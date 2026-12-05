@@ -43,7 +43,7 @@ include 'includes/header.php';
 </div>
 <dialog id="dlg"><form method="post" class="modal-body"><h2 class="modal-title"></h2><?= csrf_field() ?><input type="hidden" name="id" value="">
   <div class="field"><label for="f_np">Nama paket</label><input id="f_np" name="nama_paket" required></div>
-  <div class="field"><label for="f_h">Harga per kg (Rp)</label><input id="f_h" name="harga_perkg" type="number" min="1" step="100" inputmode="numeric" required></div>
+  <div class="field"><label for="f_h">Harga per kg (Rp)</label><input id="f_h" name="harga_perkg" type="number" min="1" step="1" inputmode="numeric" required></div>
   <div class="field"><label for="f_e">Estimasi selesai</label><input id="f_e" name="estimasi" placeholder="2 Hari" required><div class="hint">Awali dengan angka hari, mis. "2 Hari".</div></div>
   <div class="modal-actions"><button type="button" class="btn btn-soft" data-close>Batal</button><button class="btn">Simpan</button></div>
 </form></dialog>
